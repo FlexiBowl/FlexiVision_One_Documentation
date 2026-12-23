@@ -156,7 +156,7 @@ Spezifikationen des Kameranetzkabels
 
 | Pin | Designation             |
 |-----|-------------------------|
-| 1   | +12 VDC Camera Power    |
+| 1   | +12/+24 VDC Camera Power    |
 | 2   | I/O Input 1             |
 | 3   | Not Connected           |
 | 4   | I/O Out 1               |
